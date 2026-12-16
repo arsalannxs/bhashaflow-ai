@@ -1,0 +1,37 @@
+{
+  "sequences": [
+    {"tone": "CASUAL", "text": "Kal ki meeting ka scene kya hai bro?"},
+    {"tone": "CASUAL", "text": "Kal ki meeting ka update de dena yaar."},
+    {"tone": "CASUAL", "text": "Aaj thoda late ho jaunga traffic bahut zyada hai."},
+    {"tone": "CASUAL", "text": "Aaj thoda mood off hai shaam ko milte hain."},
+    {"tone": "CASUAL", "text": "Main tujhe shaam tak confirm karke batata hoon."},
+    {"tone": "CASUAL", "text": "Main tujhe WhatsApp par details bhej deta hoon."},
+    {"tone": "CASUAL", "text": "Is task ko aaj hi khatam karte hain bhai."},
+    {"tone": "CASUAL", "text": "Is task ko abhi side mein rakhte hain pehle lunch karte hain."},
+    {"tone": "CASUAL", "text": "Thanks for the help bro really appreciate it!"},
+    {"tone": "CASUAL", "text": "Bhai aaj office se nikalne mein thoda time lagega."},
+    {"tone": "CASUAL", "text": "Weekend pe koi badhiya plan banate hain yaar."},
+    {"tone": "CASUAL", "text": "Abhi thoda busy hoon thodi der mein call karta hoon."},
+    {"tone": "CASUAL", "text": "Yaar woh file abhi tak load nahi ho rahi hai."},
+    {"tone": "CASUAL", "text": "Chalo evening mein chai peene chalte hain."},
+    {"tone": "CASUAL", "text": "Koi tension mat le sab manage ho jayega."},
+    {"tone": "CASUAL", "text": "Tune naya update check kiya kya bahut mast hai."},
+
+    {"tone": "PROFESSIONAL", "text": "Kal ki meeting ka agenda aur update share kar dijiye."},
+    {"tone": "PROFESSIONAL", "text": "Kal ki meeting ka minutes of meeting maine email kar diya hai."},
+    {"tone": "PROFESSIONAL", "text": "Aaj thoda delay ho sakta hai please schedule adjust kar lijiye."},
+    {"tone": "PROFESSIONAL", "text": "Aaj thoda bandwidth kam hai hum isse kal morning mein review karenge."},
+    {"tone": "PROFESSIONAL", "text": "Main aapko end of day tak final report bhej dunga."},
+    {"tone": "PROFESSIONAL", "text": "Main aapko client call ke baad detailed update share karta hoon."},
+    {"tone": "PROFESSIONAL", "text": "Is task ko priority par complete karna zaroori hai."},
+    {"tone": "PROFESSIONAL", "text": "Is task ko deadline se pehle finalize karke submit kar dijiye."},
+    {"tone": "PROFESSIONAL", "text": "Thanks for your prompt response and continuous support."},
+    {"tone": "PROFESSIONAL", "text": "Please check the attached document and share your valuable feedback."},
+    {"tone": "PROFESSIONAL", "text": "Aaj ki sprint review meeting 4 PM par scheduled hai."},
+    {"tone": "PROFESSIONAL", "text": "Kripya apni availability confirm kar dijiye taaki call schedule ho sake."},
+    {"tone": "PROFESSIONAL", "text": "Humne production deployment successfully complete kar liya hai."},
+    {"tone": "PROFESSIONAL", "text": "Agar aapko koi clarification chahiye toh please let me know."},
+    {"tone": "PROFESSIONAL", "text": "Project timeline ke according hum bilkul track par hain."},
+    {"tone": "PROFESSIONAL", "text": "Kindly review the latest changes before tomorrow morning."}
+  ]
+}
